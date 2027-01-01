@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Only the newest [GitHub release](https://github.com/dsbaars/bunker46-extension/releases) gets
+Only the newest [GitHub release](https://github.com/bunker46/bunker46-extension/releases) gets
 security fixes. Every change merged into `main` is released there first; the
 [Chrome Web Store](https://chromewebstore.google.com/detail/bunker46/hffbfaedhainmpaodhdgepnmmkmpahaa)
 and [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/bunker46/) listings follow after
@@ -15,7 +15,7 @@ Please **do not** open a public issue or pull request for a security problem. Us
 private channels instead:
 
 - **GitHub private vulnerability reporting** (preferred):
-  [report a vulnerability](https://github.com/dsbaars/bunker46-extension/security/advisories/new)
+  [report a vulnerability](https://github.com/bunker46/bunker46-extension/security/advisories/new)
 - **Email:** [barge.lifter843@tupe.top](mailto:barge.lifter843@tupe.top)
 
 A useful report includes:
@@ -53,9 +53,9 @@ In scope is this extension, in particular:
 
 Out of scope (please report these to the project concerned):
 
-- the remote signer itself: [Bunker46](https://github.com/dsbaars/bunker46) or any other NIP-46
+- the remote signer itself: [Bunker46](https://github.com/bunker46/bunker46) or any other NIP-46
   signer (for Bunker46, use its own
-  [private vulnerability reporting](https://github.com/dsbaars/bunker46/security/advisories/new));
+  [private vulnerability reporting](https://github.com/bunker46/bunker46/security/advisories/new));
 - relays, `nostr-tools` and other dependencies, unless the problem lies in how this extension uses
   them;
 - browser bugs;
